@@ -121,13 +121,10 @@ Net tradeoff: 1% accuracy cost for 18% correlation gain.
 ```
 blackbox-hackathon/
 ├── README.md
-├── notebooks/
-│   └── blackbox_pipeline.ipynb      # Full pipeline: 57 cells, 15 runs, all code + outputs
-├── docs/
-│   ├── blackbox_hackathon_solution_deep_dive.pdf   # Detailed technical report (9 sections, 6 diagrams)
-│   └── ml_functions_reference.xlsx                  # Complete ML function specs (10 columns x 5 functions)
-└── presentation/
-    └── The_Data_Gamblers_x_BlackBox.pptx            # 4-slide presentation deck
+├── blackbox_pipeline_solution_deep_dive.ipynb      # Full pipeline: 57 cells, 15 runs, all code + outputs
+├── blackbox_hackathon_solution_deep_dive.pdf   # Detailed technical report (9 sections, 6 diagrams)
+├── ml_functions_reference.xlsx                  # Complete ML function specs (10 columns x 5 functions)
+└── The_Data_Gamblers_x_BlackBox.pptx            # 4-slide presentation deck
 ```
 
 ---
@@ -142,6 +139,6 @@ blackbox-hackathon/
 
 ---
 
-## Key Takeaway
+## Final Takeaway
 
 Predicting individual survey responses is about understanding what makes each person unique. Claude understood WHAT each person is like from their text. The ML models knew HOW personality traits statistically translate to survey answers. The adaptive blending knew WHEN to trust which engine. And the variance scaling made sure we expressed those differences loudly enough for the correlation metric to pick them up.
